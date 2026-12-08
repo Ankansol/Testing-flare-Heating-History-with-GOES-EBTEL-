@@ -5,4 +5,14 @@
 3. Plotted the Flare light curve.
 4. Updated week1 work with width 1.0 Mm and Full loop length 80Mm to find Emission measure.
 
-**Task Repeated Heating Experiment**
+## Task Repeated Heating Experiment
+**Single Pulse Heating**
+![One Pulse Heating](Progress_and_docs/plots_figures/week2/one_pulse_heating.png)
+Loop Half Length: 40Mm\
+Pulse shape: Triangular\
+Background Heating: 3.50e-05 cm^-3 s^-1\
+Pulse duration: 500s\
+Peak Heating Rate: 0.04 erg cm^-3 s^-1\
+Heating Partition: 1.00\
+
+
