@@ -7,7 +7,7 @@
 
 ## Task Repeated Heating Experiment
 **Single Pulse Heating**\
-![One Pulse Heating](Progress_and_docs/plots_figures/week2/one_pulse_heating.png)\
+![One Pulse Heating](plots_figures/week2/one_pulse_heating.png)\
 Loop Half Length: 40Mm\
 Pulse shape: Triangular\
 Background Heating: 3.50e-05 cm^-3 s^-1\
