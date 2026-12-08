@@ -6,7 +6,7 @@
 4. Updated week1 work with width 1.0 Mm and Full loop length 80Mm to find Emission measure.
 
 ## Task Repeated Heating Experiment
-**Single Pulse Heating**
+**Single Pulse Heating**\
 ![One Pulse Heating](Progress_and_docs/plots_figures/week2/one_pulse_heating.png)
 Loop Half Length: 40Mm\
 Pulse shape: Triangular\
