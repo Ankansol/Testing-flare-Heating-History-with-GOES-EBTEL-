@@ -1,4 +1,4 @@
-# Testing flare Heating History with GOES EBTEL_PLUS_PLUS
+# Investigating Solar Flare Heating with Soft X-ray Observations and Numerical Modelling.
 This repository contain my M.Sc Dissertation project on ***“Investigating Solar Flare Heating with Soft X-ray Observations and
 Numerical Modelling.'***. This project is carried out remotely under the supervision of **Dr. Laura A. Hayes**, **Dublin Institute For Advance Studies, Dublin.**\
 **Project Description**\
