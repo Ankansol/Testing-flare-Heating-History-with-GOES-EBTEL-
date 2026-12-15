@@ -32,7 +32,8 @@ The Parameters are:
 - Peak heating rate    : 0.04 erg cm^-3^ s^-1^
 - Heating partition    : 1.0
 - Simulation time: 5000 s
-![single_strands_identical_parameter_low_heating](https://hackmd.io/_uploads/SJesTwRe7l.png)
+<img width="1011" height="911" alt="single_strands_identical_parameter_low_heating" src="https://github.com/user-attachments/assets/3c7f54c4-fd60-4526-bdaa-42a37bd9c711" />
+
 peak GOES class: A0.0555
 bundles like this (1 strands) needed for an M1 flare: 18018.23.
 Here the Single strand is giving A0.0555 class GOES Irradiance.
@@ -48,7 +49,8 @@ In this single strand, the maxima temperature, density , emission measure and GO
 - Total heating input       : 6.393e+26 erg
 - 
 **Temperature , Emission Measure , density and GOES Irradiance results are:**
-![combine_single_strands_identical_parameter_low_heating](https://hackmd.io/_uploads/r1pf2D0gml.png)
+<img width="1111" height="1411" alt="combine_single_strands_identical_parameter_low_heating" src="https://github.com/user-attachments/assets/610b3c8c-b7ea-4296-a5ed-7b8b732762c7" />
+
 - Maximum Temperature: 8.240 MK
 - Temperature peak time: 259.0 s (4.32 min)
 - Maximum mean density : 4.066e+09 cm^-3
@@ -63,7 +65,8 @@ In this single strand, the maxima temperature, density , emission measure and GO
 ## Multiple Strand Experiment
 Here i would like to see the how will the result look for multiple strand having same simultaneous heating, same length and width and same identical parameters from above.
 For this i begin with **N=100** strands , here its means we choose 100 strands of 40Mm half length with peak heating rate of 0.04 erg cm^-3^ s^-1^.
-![100_strands_identical_parameter_low_heating](https://hackmd.io/_uploads/BkZ-Ju0l7l.png)
+<img width="1011" height="911" alt="100_strands_identical_parameter_low_heating" src="https://github.com/user-attachments/assets/d3b3d9d9-c695-405d-9a08-4aaa656b3076" />
+
 peak GOES class: A5.55
 bundles like this (100 strands) needed for an M1 flare: 180.18.
 
@@ -71,7 +74,8 @@ bundles like this (100 strands) needed for an M1 flare: 180.18.
 - Total Volume : 6.283 * 10^27^ cm^3^
 
 For 100 strands having the same parameters given to single strand, it gives A5.55 GOES class irradiance(compare to single strand which gives A0.055.basically for 100 strands its 100 times. )
-![combine_single_strands_identical_parameter_low_heating](https://hackmd.io/_uploads/BJRxldRlQg.png)
+<img width="1111" height="1411" alt="combine_100_strands_identical_parameter_low_heating" src="https://github.com/user-attachments/assets/d5577c85-06f1-4a89-b221-3c2108c57ae9" />
+
 
 **The resulted Temperature, Emission measure, Density , GOES irradiance are:**
 **Heating Energy**
@@ -100,7 +104,8 @@ XRS-A peak time      : 336.0 s (5.60 min)
 XRS-B peak time      : 408.0 s (6.80 min)
 
 **GOES Inversion for the 100 strands**
-![100_identical_parameter_GOES_Inversion](https://hackmd.io/_uploads/r1GVzuClXx.png)
+<img width="811" height="611" alt="100_identical_parameter_GOES_Inversion" src="https://github.com/user-attachments/assets/66b04631-5ac8-4d65-9596-6ad3b093d09d" />
+
 largest difference in T:  1.9e-06
 largest difference in EM: 4.3e-06
 
