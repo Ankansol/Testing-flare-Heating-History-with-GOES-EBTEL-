@@ -160,8 +160,7 @@ The Parameters are:
 - Peak heating rate    : 8.3 erg cm^-3^ s^-1^
 - Heating partition    : 1.0
 - Simulation time: 5000 s
-
-![single_strand_high_peak_heating_rate_8.3](https://hackmd.io/_uploads/S1SGhFAxXg.png)
+<img width="1011" height="911" alt="single_strand_high_peak_heating_rate_8 3" src="https://github.com/user-attachments/assets/b49f5d58-0944-4c9a-9e04-15f273c954f8" />
 
 peak GOES class: C4.47
 bundles like this (1 strands) needed for an M1 flare: 2.24
@@ -177,8 +176,8 @@ Here, for High Peak Heating rate of 8.3 erg cm^-3^ s^-1^ gives us a C4.47 class 
 - Total heating input       : 1.304e+29 erg
 
 **The temperature, Density, Emission Measurer , GOES Irradiance are:**
+<img width="1111" height="1411" alt="combine_single_strands_identical_parameter_8 3_high_heating" src="https://github.com/user-attachments/assets/f3981ea3-e3f8-4b8d-9b87-6d54048e8a6c" />
 
-![combine_single_strands_identical_parameter_8.3_high_heating](https://hackmd.io/_uploads/r1VtatRe7e.png)
 
 - Maximum Temperature: 37.745 MK
 Temperature peak time: 270.0 s (4.50 min)
@@ -215,13 +214,15 @@ The Parameters are:
 - Peak heating rate    : 8.3 erg cm^-3^ s^-1^
 - Heating partition    : 1.0
 - Simulation time: 5000 s
+  
+<img width="1011" height="911" alt="Multiple_high_peak_heating_rate_8 3" src="https://github.com/user-attachments/assets/0bdbd2b8-2049-4d00-92fa-dfa517ec8a48" />
 
-![Multiple_high_peak_heating_rate_8.3](https://hackmd.io/_uploads/B1pEgqAxmx.png)
+
 
 
 peak GOES class: **M1.34**
+<img width="1111" height="1411" alt="combine_multiple_strands_identical_parameter_8 3_high_heating" src="https://github.com/user-attachments/assets/c1773cd2-9cbe-44dd-a937-cc0f705a5252" />
 
-![combine_multiple_strands_identical_parameter_8.3_high_heating](https://hackmd.io/_uploads/ByuSx9CeXg.png)
 
 Maximum Temperature: 37.745 MK
 Temperature peak time: 270.0 s (4.50 min)
@@ -243,7 +244,9 @@ Peak XRS-B flux      : 1.340e-05 W m^-2
 XRS-B peak time      : 515.0 s (8.58 min)
 
 **GOES Inversion**
-![high_goews_inversion_Multiple_strand_high_peak_heating_rate_8.3](https://hackmd.io/_uploads/H13VqsCgQx.png)
+<img width="811" height="611" alt="high_goews_inversion_Multiple_strand_high_peak_heating_rate_8 3" src="https://github.com/user-attachments/assets/31a66054-c3e4-477a-bd85-2b5da6f469b5" />
+
+
 
 largest difference in T:  1.9e-06
 largest difference in EM: 5.6e-06
@@ -252,7 +255,9 @@ The largest difference in Temperature is 0.0009% & the largest difference inn Em
 
 **The Key difference i noticed between single strands and 3 strands for high heating rate**
 
-| ![combine_single_strands_identical_parameter_8.3_high_heating](https://hackmd.io/_uploads/r1VtatRe7e.png) | ![combine_multiple_strands_identical_parameter_8.3_high_heating](https://hackmd.io/_uploads/ByuSx9CeXg.png) |
+|<img width="1111" height="1411" alt="combine_single_strands_identical_parameter_8 3_high_heating" src="https://github.com/user-attachments/assets/6dd4fb5e-0115-4039-84c2-4e65ab481cb1" />
+ | !<img width="1111" height="1411" alt="combine_multiple_strands_identical_parameter_8 3_high_heating" src="https://github.com/user-attachments/assets/2c4f2160-12fc-446d-abeb-1f46423e3b3e" />
+ |
 | :-: | :-: |
 | Single Strand with peak heating rate of 8.3 erg cm^-3^ s^-1^ | Multiple Strand (N=3) with peak heating rate of 8.3 erg cm^-3^ s^-1^|
 
@@ -311,8 +316,8 @@ The experiment are two:
 **Total area: 7.854*10^15^ cm^2^**
 **Total Volume: 6.283 * 10^25^ cm^3^**
 **total excess heating energy = 1.304e+29 erg**
+<img width="1111" height="1411" alt="Strand_half_volume_simulataneous heating" src="https://github.com/user-attachments/assets/c2519326-da10-49f2-b2cf-8cabeff9c2ae" />
 
-![Strand_half_volume_simulataneous heating](https://hackmd.io/_uploads/BkfAjhCx7x.png)
 
 --- HEATING ENERGY ---
 Excess energy density     : 2075.000 erg cm^-3
@@ -386,14 +391,16 @@ If i look, here overall result are same as the result from before, The temperatu
 - Peak heating rate    : 8.30e+00 erg cm^-3 s^-1 (per strand)
 - Heating partition    : 1.0
 Here the width is 0.7071Mm and pulsing heating time are 0s and 500s , the rest parameters are same.
+<img width="1011" height="911" alt="Strand_half_volume_distributed_heating_t_em_flux" src="https://github.com/user-attachments/assets/e5ae027c-5f6f-4ab1-a1f9-a40b1696b7f3" />
 
-![Strand_half_volume_distributed_heating_t_em_flux](https://hackmd.io/_uploads/SJEz_60x7e.png)
+
 
 peak GOES class: C3.67
 loops like this needed for an M1 flare: 2.73
 Here in the sequential heating, the GOES class is less (C3.67) compare to simultaneous heating. This could be due to in simultaneous experiment both the strand heating start together and both contribute strongly at the same time, but in sequential heating, the heating history of both strand are different, one strand is already heated and evolving whereas the other strand is just started to heated.
+<img width="1111" height="1411" alt="Strand_half_volume_distributed_heating" src="https://github.com/user-attachments/assets/f1d5c99d-0e9f-45f5-badb-21ee0a8506b0" />
 
-![Strand_half_volume_distributed_heating](https://hackmd.io/_uploads/rJ0w9aClmx.png)
+
 
 - **HEATING ENERGY**
 Excess energy density (per strand) : 2075.000 erg cm^-3
