@@ -1,19 +1,19 @@
 # Week 4 & 5 
 ## Task Done
 - Run and study the example and guide provided regarding the synthetic GOES Light curve\
-- Experiment with a single pulse of 500 seconds for two different peak heating rates (0.04 erg cm^-3^ s^-1^ & 8.3 erg cm^-3^ s^-1^) and make a synthetic GOES Light curve.\
+- Experiment with a single pulse of 500 seconds for two different peak heating rates ($0.04 \text{erg cm}^-3 \text{s}^-1$ & $8.3 \text{erg cm}^-3 \text{s}^-1$) and make a synthetic GOES Light curve.\
 - Experimented with a single pulse of different pulse durations of 250 seconds & 1500 seconds for both peak heating rates & made a synthetic GOES light curve.\
-- Experimented with 3 repeated pulses ( single pulse, three repeated pulses with a short waiting time & three pulses with a long waiting time) for peak heating rates of 0.04 erg cm^-3 s^-1 & 8.3 erg cm^-3 s^-1 and made a synthetic GOES light curve.\
+- Experimented with 3 repeated pulses ( single pulse, three repeated pulses with a short waiting time & three pulses with a long waiting time) for peak heating rates of $0.04 \text{erg cm}^-3 \text{s}^-1$ & $8.3 \text{erg cm}^-3 \text{s}^-1 and made a synthetic GOES light curve.\
 ## Results of Experiment
 **Experiment 1: Single Pulse Duration of 500 second (peak heating rate $0.04\text{ erg cm}^{-3}\text{ s}^{-1}$ & $8.3\text{ erg cm}^{-3}\text{ s}^{-1}$**
 
 _Parameters_
 - Half-length : 40.0 Mm 
 - Assumed width : 1.0 Mm 
-- Cross-sectional area : 7.854e+15 cm^2^ 
-- Loop volume : 6.283e+25 cm^3 
-- Background heating : 3.50e-05 erg cm^-3 s^-1
-**1.a. Low Peak heating rate of 0.04 erg cm^-3^ s^-1^** <br>
+- Cross-sectional area : 7.854e+15 $\text{cm}^2$ 
+- Loop volume : 6.283e+25 $\text{cm}^3 $
+- Background heating : 3.50e-05 $\text{erg cm}^-3 \text{s}^-1$
+**1.a. Low Peak heating rate of $0.04 \text{erg cm}^-3^ \text{s}^-1^$** <br>
 - Pulse Duration:500 seconds
 - Simulation Duration: 5000 second
 - Heating partition : 1.0
@@ -195,3 +195,14 @@ limit_XRS b = 3e-8  W / u.m^2
 largest difference in T: 1.6e-06 
 largest difference in EM: 4.2e-06
 
+**Experiment 3: Single Pulse Duration of 1500 second (peak heating rate rate $0.01333 \text{erg cm}^-3 \text{s}^-1$ & $2.767 \text{erg cm}^-3 \text{s}^-1 )**<br>
+- Half-length : 40.0 Mm 
+- Assumed width : 1.0 Mm 
+- Cross-sectional area : 7.85e+15 cm2
+- Loop volume : 6.283e+25 cm3
+- Background heating : 3.50e-05 erg cm^-3 s^-1
+
+- Pulse Duration:1500 seconds
+= Simulation Duration: 1500 second
+- Heating partition : 1.0
+![](Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_peakheating_flare_evo.png)
