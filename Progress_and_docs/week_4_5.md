@@ -5,7 +5,7 @@
 - Experimented with a single pulse of different pulse durations of 250 seconds & 1500 seconds for both peak heating rates & made a synthetic GOES light curve.\
 - Experimented with 3 repeated pulses ( single pulse, three repeated pulses with a short waiting time & three pulses with a long waiting time) for peak heating rates of 0.04 erg cm^-3 s^-1 & 8.3 erg cm^-3 s^-1 and made a synthetic GOES light curve.\
 ## Results of Experiment
-**Experiment 1: Single Pulse Duration of 500 second (peak heating rate 0.04 erg cm^-3^ s^-1^ & 8.3 erg cm^-3^ s^-1^)**
+**Experiment 1: Single Pulse Duration of 500 second (peak heating rate $0.04\text{ erg cm}^{-3}\text{ s}^{-1}$ & $8.3\text{ erg cm}^{-3}\text{ s}^{-1}$**
 
 _Parameters_
 - Half-length : 40.0 Mm 
