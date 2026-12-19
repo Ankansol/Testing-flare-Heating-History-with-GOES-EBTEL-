@@ -205,4 +205,4 @@ largest difference in EM: 4.2e-06
 - Pulse Duration:1500 seconds
 = Simulation Duration: 1500 second
 - Heating partition : 1.0
-![](Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_peakheating_flare_evo.png)
+![](Testing-flare-Heating-History-with-GOES-EBTEL-/Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_peakheating_flare_evo.png)
