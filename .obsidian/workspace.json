@@ -34,7 +34,7 @@
               "type": "markdown",
               "state": {
                 "file": "Progress_and_docs/week_6.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
@@ -208,8 +208,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "90e02b8d62194c22",
+  "active": "cc94af21d1be4647",
   "lastOpenFiles": [
+    "Progress_and_docs/plots_figures/Week6/multiple strands experiment/single_strands_identical_parameter_low_heating.png",
+    "Progress_and_docs/week_6.md",
     "Progress_and_docs/plots_figures/Week6/different Pulse durations/unequal_Pulse_unequal_waiting_short_long_temp_xrs_em.png",
     "Progress_and_docs/plots_figures/Week6/different Pulse durations/unequal_Pulse_unequal_waiting_short_long_combine.png",
     "Progress_and_docs/plots_figures/Week6/different Pulse durations/unequal_Pulse_unequal_waiting_long_short_temp_xrs_em.png",
@@ -221,7 +223,6 @@
     "Progress_and_docs/plots_figures/Week6/different Pulse durations/Different_pulse_same_waiting_combine_plot.png",
     "Progress_and_docs/plots_figures/Week6/different Pulse durations",
     "Progress_and_docs/plots_figures/Week6/multiple strands experiment/high heating simultaneous 500s/single_strand_high_peak_heating_rate_8.3.png",
-    "Progress_and_docs/plots_figures/Week6/multiple strands experiment/high heating simultaneous 500s/Multiple_high_peak_heating_rate_8.3.png",
     "Progress_and_docs/plots_figures/Week6/multiple strands experiment/high heating simultaneous 500s",
     "Progress_and_docs/plots_figures/Week6/multiple strands experiment/2_stand_half_volume",
     "Progress_and_docs/plots_figures/Week6/multiple strands experiment",
@@ -232,7 +233,6 @@
     "notebooks/week_4_5/week4_example_test.ipynb",
     "notebooks/week_4_5/week4_example_rerun_syn_GOES.ipynb",
     "Progress_and_docs/week_4_5.md",
-    "Progress_and_docs/week_6.md",
     "Untitled.md",
     "Plot.md",
     "Progress_and_docs/week6.md"
