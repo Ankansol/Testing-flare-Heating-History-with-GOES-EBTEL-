@@ -38,5 +38,7 @@ The Parameters are: <br>
 - Total excess energy       : 6.283e+26 erg<br>
 - Background total energy: 1.100e+25 erg<br>
 - Total heating input       : 6.393e+26 erg<br>
-- 
+
 **Temperature, Emission Measure, density and GOES Irradiance results are:**
+![Combine single strand](plots_figures/Week6/multiple_strands_experiment/single_strands_identical_parameter_low_heating.png)
+
