@@ -76,19 +76,19 @@ Peak XRS-B flux : 4.486e-06 W m^-2 <br>
 - Maximum temperature : 37.745 MK 
 - Temperature peak time: 270.0 s (4.50 min) 
 - DENSITY 
-Initial density : 2.059e+08 cm^-3 
-Maximum density : 1.471e+11 cm^-3 
-Density peak time : 700.0 s (11.67 min) 
-Final density : 1.501e+08 cm^-3 
-- VOLUME EMISSION MEASURE 
-Peak volume EM : 1.128e+48 cm^-3 
-Time of peak EM : 700.0 s (11.67 min) 
+Initial density : 2.059e+08 cm^-3 \
+Maximum density : 1.471e+11 cm^-3\
+Density peak time : 700.0 s (11.67 min) \
+Final density : 1.501e+08 cm^-3 \
+- VOLUME EMISSION MEASURE \
+Peak volume EM : 1.128e+48 cm^-3 \ 
+Time of peak EM : 700.0 s (11.67 min) \ 
 - GOES XRS-A 
-Peak XRS-A flux : 2.881e-06 W m^-2 
-XRS-A peak time : 470.0 s (7.83 min) 
+Peak XRS-A flux : 2.881e-06 W m^-2 \
+XRS-A peak time : 470.0 s (7.83 min) \ 
 - GOES XRS-B 
-Peak XRS-B flux : 4.468e-06 W m^-2 
-XRS-B peak time : 520.0 s (8.67 min)
+Peak XRS-B flux : 4.468e-06 W m^-2 \
+XRS-B peak time : 520.0 s (8.67 min) \
 
 **GOES Inversion**<br>
 
