@@ -13,32 +13,32 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Progress_and_docs/week_4_5.md",
+                "file": "Progress_and_docs/week_6.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "week_4_5"
+              "title": "week_6"
             }
           }
         ]
       },
       {
-        "id": "f0a51b46cf33e63d",
+        "id": "d638f20c7e174657",
         "type": "tabs",
         "children": [
           {
-            "id": "06e40db449740d6f",
+            "id": "cc94af21d1be4647",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Progress_and_docs/week_4_5.md",
+                "file": "Progress_and_docs/week_6.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "week_4_5"
+              "title": "week_6"
             }
           }
         ]
@@ -103,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "ea8490077d719f85",
@@ -120,7 +119,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Progress_and_docs/week_4_5.md",
+                "file": "Progress_and_docs/week_6.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +138,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Progress_and_docs/week_4_5.md",
+                "file": "Progress_and_docs/week_6.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -182,7 +181,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Progress_and_docs/week_4_5.md",
+                "file": "Progress_and_docs/week_6.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,8 +210,18 @@
   },
   "active": "90e02b8d62194c22",
   "lastOpenFiles": [
-    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_inverse.png",
+    "notebooks/week_4_5/week5_8.3heat_Experiment_synthetic_goes.ipynb",
+    "notebooks/week_4_5/week5_0.04heat_Experiment_synthetic_goes.ipynb",
+    "notebooks/week_4_5/week4_example_test.ipynb",
+    "notebooks/week_4_5/week4_example_rerun_syn_GOES.ipynb",
+    "notebooks/week_4_5/8.3heating_repeated_heating_expt_syn_goes - Copy.ipynb",
+    "notebooks/week_4_5/0.04heating_repeated_heating_expt_syn_goes.ipynb",
+    "notebooks/week_4_5",
+    "notebooks/New folder",
     "Progress_and_docs/week_4_5.md",
+    "Progress_and_docs/week_6.md",
+    "Untitled.md",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_inverse.png",
     "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04.png",
     "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_combine.png",
     "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_8.3_inverse.png",
@@ -222,7 +231,6 @@
     "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_0.04.png",
     "Progress_and_docs/plots_figures/Week_4_5/150sec_0.01333_inverse_GOES.png",
     "Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_peakheating_flare_evo.png",
-    "Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_combine_em_temp_lc.png",
     "Plot.md",
     "Progress_and_docs/week6.md"
   ]

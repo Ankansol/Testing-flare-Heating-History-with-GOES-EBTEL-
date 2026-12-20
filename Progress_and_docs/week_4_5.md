@@ -8,11 +8,11 @@
 **Experiment 1: Single Pulse Duration of 500 second (peak heating rate $0.04\text{ erg cm}^{-3}\text{ s}^{-1}$ & $8.3\text{ erg cm}^{-3}\text{ s}^{-1}$**
 
 _Parameters_
-- Half-length : 40.0 Mm 
-- Assumed width : 1.0 Mm 
-- Cross-sectional area : 7.854e+15 $\text{cm}^2$
-- Loop volume : 6.283e+25 $\text{cm}^{-3}$
-- Background heating : 3.50e-05 $\text{erg cm}^{-3} \text{s}^{-1}$
+- Half-length : 40.0 Mm   
+- Assumed width : 1.0 Mm   
+- Cross-sectional area : 7.854e+15 $\text{cm}^2$    
+- Loop volume : 6.283e+25 $\text{cm}^{-3}$  
+- Background heating : 3.50e-05 $\text{erg cm}^{-3} \text{s}^{-1}$  
 
 **1.a. Low Peak heating rate of $0.04 \text{erg cm}^{-3} \text{s}^{-1}$** <br>
 - Pulse Duration:500 seconds
