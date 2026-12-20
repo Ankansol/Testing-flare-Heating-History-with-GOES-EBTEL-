@@ -50,7 +50,7 @@ XRS-A peak time : 338.3 s (5.64 min) <br>
 - GOES XRS-B 
 Peak XRS-B flux : 5.550e-10 W m^-2 <br>
 XRS-B peak time : 408.3 s (6.81 min) <br>
-**GOES Inversion**
+**GOES Inversion**<br>
   
   <img width="811" height="611" alt="500sec_0 04_inverse_GOES" src="https://github.com/user-attachments/assets/5db0f8c9-510c-47c4-ba47-8f3bb8fc953b" />
 - Peak XRS-A: 2.832089848338756e-11 W / m2 <br>
@@ -76,19 +76,19 @@ Peak XRS-B flux : 4.486e-06 W m^-2 <br>
 - Maximum temperature : 37.745 MK 
 - Temperature peak time: 270.0 s (4.50 min) 
 - DENSITY 
-Initial density : 2.059e+08 cm^-3 <br>
-Maximum density : 1.471e+11 cm^-3 <br>
-Density peak time : 700.0 s (11.67 min) <br>
-Final density : 1.501e+08 cm^-3 <br>
+Initial density : 2.059e+08 cm^-3 
+Maximum density : 1.471e+11 cm^-3 
+Density peak time : 700.0 s (11.67 min) 
+Final density : 1.501e+08 cm^-3 
 - VOLUME EMISSION MEASURE 
-Peak volume EM : 1.128e+48 cm^-3 <br>
-Time of peak EM : 700.0 s (11.67 min) <br>
+Peak volume EM : 1.128e+48 cm^-3 
+Time of peak EM : 700.0 s (11.67 min) 
 - GOES XRS-A 
-Peak XRS-A flux : 2.881e-06 W m^-2 <br>
-XRS-A peak time : 470.0 s (7.83 min) <br>
+Peak XRS-A flux : 2.881e-06 W m^-2 
+XRS-A peak time : 470.0 s (7.83 min) 
 - GOES XRS-B 
-Peak XRS-B flux : 4.468e-06 W m^-2 <br>
-XRS-B peak time : 520.0 s (8.67 min)<br>
+Peak XRS-B flux : 4.468e-06 W m^-2 
+XRS-B peak time : 520.0 s (8.67 min)
 
 **GOES Inversion**<br>
 
@@ -238,7 +238,7 @@ XRS-A peak time : 1070.0 s (17.83 min)
  Peak XRS-B flux: 3.329e-10 W m^-2
 XRS-B peak time: 1200.0 s (20.00 min)
 
-**GOES Inversion**
+**GOES Inversion**<br>
 ![GOES inversion of low peak heating](plots_figures/Week_4_5/150sec_0.01333_inverse_GOES.png)
 
 - Peak XRS-A: 8.666422971978346e-12 W / m2 
@@ -247,7 +247,7 @@ Limit XRS A = 1e-10 W / m^2
 limit_XRS b = 3e-8  W / u.m^2
 Peak XRS A & B below limit
 
-**3.b. high Peak Heating rate of $2.767 \text{erg cm}^{-1} \text{s}^{-1}$
+**3.b. high Peak Heating rate of $2.767 \text{erg cm}^{-1} \text{s}^{-1}$<br>
 
 ![Temp, em , GOEs evolution](plots_figures/Week_4_5/1500sec_02.767_peakheating_flare_evo.png)
 
@@ -278,7 +278,7 @@ XRS-A peak time : 1120.0 s (18.67 min)
 Peak XRS-B flux : 2.894e-06 W m^-2 
 XRS-B peak time : 1230.0 s (20.50 min)
 
-**GOES Inversion**
+**GOES Inversion**<br>
 ![GOes inversion](plots_figures/Week_4_5/1500sec_2.767_inverse_GOES.png)
 - Peak XRS-A: 3.1716644144619e-06 W / m2 
 - Peak XRS-B: 4.798093475264644e-06 W / m2
@@ -432,7 +432,7 @@ XRS-A peak time : 2370.0 s (39.50 min)
 Peak XRS-B flux : 1.998e-10 W$\text{m}^{-2}$
 XRS-B peak time : 2390.0 s (39.83 min)
 
-**GOES Inversion**
+**GOES Inversion**<br>
 ![Goes inversion short gap](plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_0.04_inverse.png)
 
 - Peak XRS-A: 3.521259227728959e-12 W / $\text{m}^2$
@@ -441,7 +441,7 @@ XRS-B peak time : 2390.0 s (39.83 min)
 - limit_XRS b = 3e-8  W / $\text{m}^2$
 - Peak XRS A & B below limit.
 
-**Experiment 4.C: Repeated Heating: Repeated heating with a short waiting of 500 second( $8.3 \text{erg cm}^{-3} \text{s}^{-1}$)**
+**Experiment 4.C: Repeated Heating: Repeated heating with a short waiting of 500 second( $8.3 \text{erg cm}^{-3} \text{s}^{-1}$)**<br>
 ![Short gap high heat](plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_8.3.png)
 - total heating energy = 1.3e+29 erg
 - peak EM = 3.90e+47 1 / cm3
@@ -473,7 +473,7 @@ XRS-A peak time : 2410.0 s (40.17 min)
 Peak XRS-B flux : 1.307e-06 W $\text{m}^{-2}$
 XRS-B peak time : 2460.0 s (41.00 min)
 
-**GOES Inversion**
+**GOES Inversion**<br>
 ![Goes inversion short gap high heating](plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_8.3_inverse.png)
 - Peak XRS-A: 6.277009282375203e-07 W / $\text{m}^2$
 - Peak XRS-B: 1.3067526341989626e-06 W / $\text{m}^2$
@@ -494,7 +494,7 @@ _parameter_
 - Simulation Duration: 15000 second
 - Heating partition : 1.0
 - 
-**Experiment 5.a: Repeated heating with long gap but lower heating**
+**Experiment 5.a: Repeated heating with long gap but lower heating**<br>
 ![Repeated heatingn long gap](plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04.png)
 
 - total heating energy = 6.3e+26 erg
@@ -527,14 +527,14 @@ XRS-A peak time : 9660.0 s (161.00 min)
 Peak XRS-B flux : 1.298e-09 W m^-2
 XRS-B peak time : 9850.0 s (164.17 min)
 
-**GOES Inversion**
+**GOES Inversion**<br>
 ![Goes inversion long gap low heating](plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_inverse.png)
 Peak XRS-A: 3.677067707640558e-11 W / $\text{m}^2$
 Peak XRS-B: 1.2975412816965182e-09 W / $\text{m}^2$
 Limit XRS A = 1e-10 W / $\text{m}^{-2}$
 limit_XRS b = 3e-8  W / $\text{m}^{-2}$
 Peak XRS A & B below limit
-**Experiment 5.b: Repeated heating with long gap but higher heating**
+**Experiment 5.b: Repeated heating with long gap but higher heating**<br>
 ![Repeated heating long gap high heat](plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_8.3.png)
 
 - total heating energy = 1.3e+29 erg
@@ -564,7 +564,7 @@ XRS-A peak time : 9760.0 s (162.67 min)
 Peak XRS-B flux : 6.045e-06 W $\text{m}^{-2}$
 XRS-B peak time : 9950.0 s (165.83 min)
 
-**GOES Inversion**
+**GOES Inversion**<br>
 ![GOES Inversion High Heat](plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_8.3_inverse.png)
 
 - Peak XRS-A: 3.415040561428649e-06 W / $\text{m}^{2}$
