@@ -34,7 +34,7 @@
               "type": "markdown",
               "state": {
                 "file": "Progress_and_docs/week_4_5.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -103,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ea8490077d719f85",
@@ -208,7 +209,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "06e40db449740d6f",
+  "active": "90e02b8d62194c22",
   "lastOpenFiles": [
     "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_inverse.png",
     "Progress_and_docs/week_4_5.md",
