@@ -29,9 +29,7 @@ The Parameters are: <br>
 - Heating partition: 1.0<br>
 - Simulation time: 5000 s<br>
 
-![single strands](plots_figures/Week6/multiple_strands_experiment/single_strands_identical_parameter_GOES_Inversion.png)
-
-
+<img width="1011" height="911" alt="single_strands_identical_parameter_low_heating" src="https://github.com/user-attachments/assets/885e710b-21b7-4081-8cfb-9bf8c80d80fd" />
 
 **Heating energy**<br>
 - Excess energy density: 10.000 $\text{erg cm}^{-3}$<br>
