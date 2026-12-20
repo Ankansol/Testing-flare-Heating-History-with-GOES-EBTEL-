@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "d8d9dd29584c113c",
+    "type": "split",
+    "children": [
+      {
+        "id": "666d876d2a4ebc6b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90e02b8d62194c22",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Progress_and_docs/week_4_5.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "week_4_5"
+            }
+          }
+        ]
+      },
+      {
+        "id": "f0a51b46cf33e63d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "06e40db449740d6f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Progress_and_docs/week_4_5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week_4_5"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "33222a61a5c445d2",
+    "type": "split",
+    "children": [
+      {
+        "id": "68a67e8cb12c2078",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe4ea3237b4fc0f5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e05e40b959a8baeb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "245bebbb3627f764",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ea8490077d719f85",
+    "type": "split",
+    "children": [
+      {
+        "id": "62bc2669e2b83bf2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4453981fcaaa997a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Progress_and_docs/week_4_5.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "469039ca0dd96b5a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Progress_and_docs/week_4_5.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "2558ef53486b3493",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b186f731984ce645",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "3aae76af30f48343",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Progress_and_docs/week_4_5.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "06e40db449740d6f",
+  "lastOpenFiles": [
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_inverse.png",
+    "Progress_and_docs/week_4_5.md",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04.png",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/long_gap_500sec_duration_0.04_combine.png",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_8.3_inverse.png",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_8.3_combine.png",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_8.3.png",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_0.04_combine.png",
+    "Progress_and_docs/plots_figures/Week_4_5/repeated_heating/short_gap_500sec_duration_0.04.png",
+    "Progress_and_docs/plots_figures/Week_4_5/150sec_0.01333_inverse_GOES.png",
+    "Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_peakheating_flare_evo.png",
+    "Progress_and_docs/plots_figures/Week_4_5/1500sec_0.01333_combine_em_temp_lc.png",
+    "Plot.md",
+    "Progress_and_docs/week6.md"
+  ]
+}
