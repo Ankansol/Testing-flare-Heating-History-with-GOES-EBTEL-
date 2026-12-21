@@ -33,12 +33,12 @@ Here we kept the Peak heating rate fixed across all the pulse. All 6 pulses get 
 - Background energy : 1.098e+25 erg 
 - Total heating input : 1.304e+29 erg
 
-![Equal waiting equal pulse duration](Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_evo.png) 
+![Equal waiting equal pulse duration](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_evo.png) 
 
 peak GOES class: C2.42 <br>
 loops like this needed for an M1 flare: 4.13 <br>
 
-![Equal Waiting Equal Pulse combine plot](Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_combine_plot.png)
+![Equal Waiting Equal Pulse combine plot](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_combine_plot.png)
 
 **Key Insights**<br>
 1. Each Pulse has equal peak heating rate of approx 13.8 4\text{erg cm}^{-3}\text{s}^{-1} with equal waiting time and equal pulse duration.
@@ -66,7 +66,7 @@ Peak GOES class : C2.42<br>
 Peak XRS-A/XRS-B : 0.594<br>
 
 **GOES Inversion**<br>
-![GOES  Inversion](Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_goes_inversion.png)
+![GOES  Inversion](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_goes_inversion.png)
 
 Largest difference in T: 1.5e-06 <br>
 Largest difference in EM: 4.0e-06 <br>
@@ -102,12 +102,12 @@ In this experiment, I take 6 equal pulses of 50 seconds, with unequal waiting ti
 - Background energy: 1.098e+25 erg 
 - Total heating input: 1.304e+29 erg
 
-![Unequal waiting equal pulse](Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_evo.png)
+![Unequal waiting equal pulse](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_evo.png)
 
 peak GOES class: C2.18 <br>
 loops like this needed for an M1 flare: 4.59 <br>
 
-![Combine plot unequal wait time and equal pulse](Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_combine_plot.png)
+![Combine plot unequal wait time and equal pulse](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_combine_plot.png)
 
 **Key Insights**<br>
 1. In this experiment, I provided multiple equal pulses but unequal waiting times with equal peak heating of approx. 13.8 $\text{erg cm}^3 \text{s}^{-1}$. If we observe, the maximum temperature is peak at first pulse , with maxima temperature 46.037MK at 27second. The temperature got reduce during the waiting of 20s; it then rose again with the 50-second pulse. We can see that pulse 2 and pulse 3 are nearly the same temperature, at approximately 37MK after a 20-second waiting time. After 600s waiting , the strands cooled with temperature around approx 13-14 Mk, with pulse 4 peaks around approx 24MK whereas 20s later pulse 5 jumps higher to approx 30MK because it starts hotter. after a second largest waiting time of 340 second, it cools to approx 17MK and rise during pulse 6 with maxima temperature of approx 26Mk.
@@ -133,7 +133,7 @@ Peak GOES class : C2.18 <br>
 
 **GOES Inversion**<br>
 
-![GOEs Inversion](Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_goes_inversion.png)
+![GOEs Inversion](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_goes_inversion.png)
 
 largest difference in T: 1.6e-06<br>
 largest difference in EM: 4.1e-06 <br>
