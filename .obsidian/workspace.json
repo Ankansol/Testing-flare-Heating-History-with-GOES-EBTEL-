@@ -103,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ea8490077d719f85",
@@ -210,6 +211,9 @@
   },
   "active": "90e02b8d62194c22",
   "lastOpenFiles": [
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_combine_plot.png",
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_goes_inversion.png",
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_evo.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_evo.png",
     "Research Journal/Week7/Week7_Single_Strand_Multiple_pulse.md",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_combine_plot.png",
@@ -229,8 +233,6 @@
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s/single_strand_high_peak_heating_rate_8.3.png",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s/Multiple_high_peak_heating_rate_8.3.png",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s/high_goews_inversion_Multiple_strand_high_peak_heating_rate_8.3.png",
-    "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s/high_goews_inversionsingle_strand_high_peak_heating_rate_8.3.png",
-    "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s/combine_single_strands_identical_parameter_8.3_high_heating.png",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high heating simultaneous 500s",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/2_stand_half_volume",
