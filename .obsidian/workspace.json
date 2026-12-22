@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Research Journal/Week7/Week7_Single_Strand_Multiple_pulse.md",
+                "file": "Research_Insights/Week7/Week7_Single_Strand_Multiple_pulse.md",
                 "mode": "source",
                 "source": true
               },
@@ -33,7 +33,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Research Journal/Week7/Week7_Single_Strand_Multiple_pulse.md",
+                "file": "Research_Insights/Week7/Week7_Single_Strand_Multiple_pulse.md",
                 "mode": "preview",
                 "source": true
               },
@@ -208,30 +208,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "90e02b8d62194c22",
+  "active": "fc49e617d7441429",
   "lastOpenFiles": [
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1d_unequal_pulse_unequal_waiting_long_short_combine.png",
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1d_unequal_pulse_unequal_waiting_long_short_goes_inversion.png",
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1d_unequal_pulse_unequal_waiting_long_short_evo.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1c_unequal_pulse_unequal_waiting_combine_plot.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1c_unequal_pulse_unequal_waiting_goes_inversion.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1c_unequal_pulse_unequal_waiting_evo.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_goes_inversion.png",
-    "Research Journal/Week7/Week7_Single_Strand_Multiple_pulse.md",
+    "Research_Insights/Week7/Week7_Single_Strand_Multiple_pulse.md",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_combine_plot.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_evo.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_evo.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_combine_plot.png",
-    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_goes_inversion.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse",
     "Progress_and_docs/plots_figures/Week7/New folder",
     "notebooks/Week7/single_strand_multiple_shortpulses.ipynb",
     "Progress_and_docs/week_6.md",
     "Progress_and_docs/week_4_5.md",
-    "Research Journal/Week7",
+    "Research_Insights/Week7",
     "Progress_and_docs/week_3.md",
     "Progress_and_docs/plots_figures/Week7",
     "notebooks/Week7",
     "Untitled",
-    "Progress_and_docs/plots_figures/Week6/different_Pulse_durations/unequal_Pulse_unequal_waiting_short_long_combine.png",
-    "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/2_stand_half_volume/Strand_half_volume_simulataneous_heating.png",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high_heating_simultaneous_500s",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/high heating simultaneous 500s",
     "Progress_and_docs/plots_figures/Week6/multiple_strands_experiment/2_stand_half_volume",
