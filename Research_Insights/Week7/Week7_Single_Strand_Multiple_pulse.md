@@ -341,4 +341,4 @@ largest difference in T: 1.8e-06 <br>
 largest difference in EM: 4.2e-06<br>
 Largest difference in temperature is 0.00018% & largest difference in emissiion measure is 0.00042%.
 
-**Github**:  
+**Github**:  https://github.com/Ankansol/Testing-flare-Heating-History-with-GOES-EBTEL-/blob/main/notebooks/Week7/single_strand_multiple_shortpulses.ipynb
