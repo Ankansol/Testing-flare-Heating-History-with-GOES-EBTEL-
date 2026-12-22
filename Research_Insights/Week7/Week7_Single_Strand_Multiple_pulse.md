@@ -133,7 +133,7 @@ Peak GOES class : C2.18 <br>
 
 **GOES Inversion**<br>
 
-![GOEs Inversion](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_goes_inversion.png)
+![GOEs Inversion](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_goes_inversion.png)
 
 largest difference in T: 1.6e-06<br>
 largest difference in EM: 4.1e-06 <br>
@@ -174,7 +174,7 @@ loops like this needed for an M1 flare: 2.79<br>
 
 **Key Insights**<br>
 1. In this experiment, we provided multiple short pulses with a long pulse duration, having an equal peak heating rate in each pulse. In this experiment, the temperature peaked at the first pulse duration of 10 sec, reaching 46.5 MK at 5 seconds. As mentioned above, this may be due to the lower density. Here, the temperature peaks at the first pulse and then drops to nearly 20MK during the waiting time of 20 seconds; it again rises from the second pulse. For the subsequent pulses after pulse 1 , it can be noticed that the longer the pulse duration, the greater the temperature increase, given that pulse 2 increased to nearly 40 MK after the first waiting of 20 seconds, but the next pulse stays at 30MK which has lesser pulse duration(10s) than pulse 2. The pulse 4(20s) is less compared to pulse 2 and 3 because pulse 2 and 3 has less waiting time, such that it peak up from the already hot plasma, whereas due to large waiting time before pulse 4 , drop the temperature to approx 9MK which again heats up during pulse 4 and reach approx 22MK. 
-2. Pulse 4 and Pulse 2 both are of the same pulse duration, but pulse 4 is much lower(~22 MK~) compared to pulse 4 (~40 MK); this can be due to higher accumulated density due to ongoing chromospheric evaporation and a lower starting temperature (pulse 2 starts from ~20 MK~ & pulse 4 starts from ~9MK).
+2. Pulse 4 and Pulse 2 both are of the same pulse duration, but pulse 4 is much lower(~22 MK~) compared to pulse 2(~40 MK); this can be due to higher accumulated density due to ongoing chromospheric evaporation and a lower starting temperature (pulse 2 starts from ~20 MK~ & pulse 4 starts from ~9MK).
 3. In the density and emission measure, rather than a sharp dip during the waiting time, there is stepwise progressive accumulation separated by nearly flat plateaus with a very minimal dip. The plasma continues to fill with each pulse given the waiting time is less, and the subsequent pulse, chromospheric evaporation fills the strand with more plasma on top of already filled plasma and the curve appears to be accelerating upward, with the final pulse contributing to major heating, pushing density and emission measure to maxima at 1580s. 
 4. In GOES light Curve, there is a small jump right near the start , a second step up before the 1000s and a much bigger rise after 1000s. In XRS a there is a drop particularly near the timestamp when temperature is less, thus XRS A gives us the information regarding the heating history, while XRS B stays nearly flat with minimal dip,and continue to rise , this shows that plasma is stayed trapped and continue to fill with subsequent pulses instead of draining away. Both XRS A and XRS B gives us the information of both the heating of our strands (particularly with respect to temperature) and XRS B inform us the whole chromospheric evaporation and the filling of plamsa in the strand. The GOES also show the maxima of GOES XRS A and XRS B at the final pulse, which points to a longer heating episode , with further cooling starts dropping XRS A while plasma keep filling the loop and keeps XRS B rising for some almost 2 more minute before XRS B too start to decrease.
 
@@ -340,3 +340,5 @@ Peak GOES class : C2.92<br>
 largest difference in T: 1.8e-06 <br>
 largest difference in EM: 4.2e-06<br>
 Largest difference in temperature is 0.00018% & largest difference in emissiion measure is 0.00042%.
+
+**Github**:  
