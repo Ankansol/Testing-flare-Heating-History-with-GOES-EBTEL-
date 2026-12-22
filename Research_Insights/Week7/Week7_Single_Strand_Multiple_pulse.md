@@ -305,3 +305,38 @@ In this experiment i am providing irregular pulses [200, 10, 40, 20, 10, 20] sec
   - Background energy : 1.097e+25 erg 
   - Total heating input : 1.304e+29 erg
 
+![Irregular Pulse temp em goes](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1de_irregular_pulse_unequal_waiting_long_short_evo.png)
+
+peak GOES class: C2.92<br>
+loops like this needed for an M1 flare: 3.43<br>
+
+![Combine Plot](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1e_irregular_pulse_unequal_waiting_long_short_combine.png)
+
+**Key Insights**<br>
+1. The temperature maxima 43.275MK at 107 second in the first long pulse,  and started to cool and reduce in  temperarture with the 340 second waiting time, the subsequent heating again rises the temperature.
+2. The Density and emission measure gradually increases in the first pulse and fills the strand with emitting plasma due to chromospheric evaporation. If we observed , the emission measure and density is maxima at 816 second , during the 600 second waiting time , the upcoming pulse just after first longer pulse fills the already filled strand with more additional emitting plasma such that the density and emission measure is maximum, after that it started to decrease in EM and density during the ongoing 600 second waiting. By the end of the heating there is a very small increase in density and em due to the last two pulse, but as the duration is very small , there is very minimal increase in density.
+3. At the start, during the first long pulse, the XRS A & XRS B rise sharply & are very closed to each other in log scale, with XRS B slightly higher, this shows that hot plasma rapidly filling the loop. During the first waiting , XRS A dips slightly but XRS B stays nearly flat, which may shows the plasma stays trapped rather than draining away. Both XRs A & XRS B reach maxima at same time 648 second, right after the end of fourth pulse. The XRs A drops faster than XRS B during ccooling with one little rise around near the end of heating which is clearer in XRS A.
+
+**Key Result**<br>
+- **TEMPERATURE**<br>
+- Maximum temperature : 43.275 MK <br>
+- Temperature peak time: 107.4 s (1.79 min)<br>
+- **DENSITY**
+Initial density : 2.059e+08 $\text{cm}^{-3}$ <br> 
+Maximum density : 1.207e+11 $\text{cm}^{-3}$ <br>
+Density peak time : 816.4 s (13.61 min) 
+Final density : 1.318e+08 $\text{cm}^{-3}$<br>
+- **VOLUME EMISSION MEASURE**<br>
+Peak volume EM : 7.596e+47 $\text{cm}^{-3}$<br>
+Time of peak EM : 816.4 s (13.61 min) 
+-  **GOES X-RAY FLUX** <br>
+Peak XRS-A flux : 1.687e-06 W $\text{m}^{-2}$ at 648.3 s (10.81 min)   <br>
+Peak XRS-B flux : 2.919e-06 W $\text{m}^{-2}$ at 648.3 s (10.81 min)<br> 
+Peak GOES class : C2.92<br>
+
+**GOES Inversion**<br>
+![Goes Inversion](../../Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1e_irregular_pulse_unequal_waiting_long_short_goes_inversion.png)
+
+largest difference in T: 1.8e-06 <br>
+largest difference in EM: 4.2e-06<br>
+Largest difference in temperature is 0.00018% & largest difference in emissiion measure is 0.00042%.

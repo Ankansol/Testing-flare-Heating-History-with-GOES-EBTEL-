@@ -208,8 +208,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "fc49e617d7441429",
+  "active": "90e02b8d62194c22",
   "lastOpenFiles": [
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1de_irregular_pulse_unequal_waiting_long_short_evo.png",
+    "Research_Insights/Week7/Week7_Single_Strand_Multiple_pulse.md",
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1e_irregular_pulse_unequal_waiting_long_short_combine.png",
+    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1e_irregular_pulse_unequal_waiting_long_short_goes_inversion.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1d_unequal_pulse_unequal_waiting_long_short_combine.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1d_unequal_pulse_unequal_waiting_long_short_goes_inversion.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1d_unequal_pulse_unequal_waiting_long_short_evo.png",
@@ -217,11 +221,6 @@
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1c_unequal_pulse_unequal_waiting_goes_inversion.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1c_unequal_pulse_unequal_waiting_evo.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_goes_inversion.png",
-    "Research_Insights/Week7/Week7_Single_Strand_Multiple_pulse.md",
-    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_combine_plot.png",
-    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1b_equal_pulse_unequal_waiting_evo.png",
-    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_evo.png",
-    "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse/1a_equal_pulse_equal_waiting_combine_plot.png",
     "Progress_and_docs/plots_figures/Week7/SingleStrand_Multiple_Pulse",
     "Progress_and_docs/plots_figures/Week7/New folder",
     "notebooks/Week7/single_strand_multiple_shortpulses.ipynb",
